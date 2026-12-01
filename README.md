@@ -1,4 +1,10 @@
-# Trionix Notes
+<p align="center">
+  <img src=".github/assets/logo.svg" alt="Trionix Notes logo" width="80" height="80">
+</p>
+
+<h1 align="center">Trionix Notes</h1>
+
+<p align="center">Telegram note capture with local speech recognition and Obsidian.</p>
 
 > **Trionix ecosystem.** Telegram capture for personal Markdown notes in Obsidian using local speech recognition and optional local AI processing. Canonical repository: `trionix-notes-bot`. Existing bot configuration, vault paths and note formats remain unchanged. Telegram transport is external; local processing does not mean end-to-end local storage. Direct integration with Trionix AI is planned, not currently implemented.
 
