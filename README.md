@@ -1,4 +1,6 @@
-# telegram-obsidian-bot
+# Trionix Notes
+
+> **Trionix ecosystem.** Telegram capture for personal Markdown notes in Obsidian using local speech recognition and optional local AI processing. Repository rebranding target: `trionix-notes`. Existing bot configuration, vault paths and note formats remain unchanged. Telegram transport is external; local processing does not mean end-to-end local storage. Direct integration with Trionix AI is planned, not currently implemented.
 
 Telegram-бот для быстрых заметок в Obsidian: принимает текст и голосовые сообщения, распознаёт речь локально, исправляет текст через локальную LLM и сохраняет итоговую заметку в папку `inbox` вашего Obsidian vault.
 
